@@ -1,0 +1,26 @@
+# Session notes (local working notes)
+G_session_notes/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output / artifacts
+valuesense_predictions.jsonl
+*.jsonl
